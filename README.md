@@ -7,7 +7,7 @@ I make whatever I would like, while focusing on entertainment.
 
 If I have an idea, there's a high likelihood I will hyperfocus on it until it's finished.
 
-My main programming software is VS Code and MySQL.
+My main programming software is ZED, I'm also learning Unity for game dev.
 My main editing software is Davinci Resolve, Adobe Photoshop, and Adobe Audition. Before I migrated to Davinci Resolve, I used to use Adobe Premiere Pro and After Effects.
 
 I've got a bunch of ideas in my head, but no time to make them😭.
